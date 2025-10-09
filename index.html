@@ -1,172 +1,13 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
   <title>Google</title>
   <meta name="description" content="Simple search page that submits queries to Google." />
-  <style>
-    :root {
-      --bg: #fff;
-      --text: #202124;
-      --muted: #5f6368;
-      --border: #dadce0;
-      --focus: #1a73e8;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #121212;
-        --text: #e8eaed;
-        --muted: #9aa0a6;
-        --border: #3c4043;
-        --focus: #8ab4f8;
-      }
-    }
-    * { box-sizing: border-box; }
-    html, body {
-      height: 100%;
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
-    }
-    .page {
-      min-height: 100%;
-      display: grid;
-      grid-template-rows: auto 1fr auto;
-    }
-    header, footer {
-      padding: 12px 16px;
-    }
-    header a, footer a {
-      color: var(--muted);
-      text-decoration: none;
-      margin-right: 16px;
-      font-size: 14px;
-    }
-    header a:hover, footer a:hover { text-decoration: underline; }
-
-    main {
-      display: grid;
-      place-items: center;
-      padding: 32px 16px 24px;
-    }
-    .logo {
-      font-size: clamp(40px, 8vw, 84px);
-      font-weight: 600;
-      letter-spacing: -1px;
-      margin-bottom: 24px;
-      user-select: none;
-      text-align: center;
-    }
-    .logo span:nth-child(1){ color:#1a73e8; }
-    .logo span:nth-child(2){ color:#ea4335; }
-    .logo span:nth-child(3){ color:#fbbc05; }
-    .logo span:nth-child(4){ color:#1a73e8; }
-    .logo span:nth-child(5){ color:#34a853; }
-    .logo span:nth-child(6){ color:#ea4335; }
-
-    .search-wrap {
-      width: min(600px, 95vw);
-    }
-    .search {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 8px 14px;
-      background: var(--bg);
-      box-shadow: 0 1px 2px rgba(0,0,0,0.05);
-    }
-    .search:focus-within {
-      border-color: var(--focus);
-      box-shadow: 0 0 0 3px color-mix(in srgb, var(--focus) 25%, transparent);
-    }
-    .search .icon { font-size: 18px; color: var(--muted); }
-    .search input[type="text"] {
-      flex: 1;
-      font: inherit;
-      color: var(--text);
-      background: transparent;
-      border: none;
-      outline: none;
-      min-width: 0;
-    }
-    .buttons {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      margin-top: 24px;
-      flex-wrap: wrap;
-    }
-    button {
-      border: 1px solid var(--border);
-      background: var(--bg);
-      color: var(--text);
-      border-radius: 4px;
-      padding: 8px 14px;
-      cursor: pointer;
-      font: inherit;
-    }
-    button:hover {
-      border-color: #c6c6c6;
-      box-shadow: 0 1px 1px rgba(0,0,0,0.1);
-    }
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      border-top: 1px solid var(--border);
-      padding-top: 12px;
-      color: var(--muted);
-      font-size: 14px;
-      justify-content: center;
-    }
-  </style>
 </head>
 <body>
-  <div class="page">
-    <header aria-label="Site header">
-      <nav aria-label="Utility">
-        <a href="https://mail.google.com" rel="noopener">Gmail</a>
-        <a href="https://www.google.com/imghp" rel="noopener">Images</a>
-      </nav>
-    </header>
-
-    <main>
-      <!-- Wordmark styled in text to avoid external assets -->
-      <div class="logo" aria-label="Google">
-        <span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span>
-      </div>
-
-      <!-- Search form that submits to Google -->
-      <form class="search-wrap" action="https://www.google.com/search" method="GET" role="search" aria-label="Google Search">
-        <div class="search">
-          <div class="icon" aria-hidden="true">🔎</div>
-          <label for="q" class="sr-only" style="position:absolute;left:-10000px;">Search</label>
-          <input id="q" name="q" type="text" placeholder="Search Google" autocomplete="off" />
-        </div>
-        <div class="buttons">
-          <button type="submit" name="btnK" value="1">Google Search</button>
-          <button type="submit" name="btnI" value="I">I'm Feeling Lucky</button>
-        </div>
-      </form>
-    </main>
-
-    <footer>
-      <div class="footer-links" aria-label="Footer">
-        <a href="https://about.google/" rel="noopener">About</a>
-        <a href="https://ads.google.com/" rel="noopener">Advertising</a>
-        <a href="https://www.google.com/services/" rel="noopener">Business</a>
-        <a href="https://www.google.com/search/howsearchworks/" rel="noopener">How Search works</a>
-        <a href="https://policies.google.com/privacy" rel="noopener">Privacy</a>
-        <a href="https://policies.google.com/terms" rel="noopener">Terms</a>
-        <a href="https://www.google.com/preferences" rel="noopener">Settings</a>
-      </div>
-    </footer>
-  </div>
-
+  
+    <h1>Hello</h1>
   <script type='text/javascript'>
 	function initEmbeddedMessaging() {
 		try {
@@ -189,3 +30,4 @@
 
 </body>
 </html>
+
